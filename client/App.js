@@ -29,7 +29,7 @@ import {
   Settings 
 } from 'lucide-react-native';
 
-const BACKEND_URL = 'http://localhost:3000/api/compile';
+const BACKEND_URL = 'https://mindweaver-server-297167973687.us-central1.run.app/api/compile';
 
 export default function App() {
   const [masteredDomain, setMasteredDomain] = useState('');
